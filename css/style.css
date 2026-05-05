@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&family=Share+Tech+Mono&display=swap');
+
+:root {
+  --win-bg: #008080;
+  --win-gray: #c0c0c0;
+  --win-dark: #808080;
+  --win-darker: #404040;
+  --win-white: #ffffff;
+  --win-black: #000000;
+  --win-blue: #000080;
+  --win-blue-light: #1084d0;
+  --win-highlight: #000080;
+  --win-text: #000000;
+  --win-window-bg: #c0c0c0;
+
+  --shadow-out: inset -1px -1px 0 #808080, inset 1px 1px 0 #ffffff;
+  --shadow-in: inset 1px 1px 0 #808080, inset -1px -1px 0 #ffffff;
+
+  --larghezza-navbar: 220px;
+  --font-main: 'Share Tech Mono', monospace;
+  --font-title: 'VT323', monospace;
+}
+
+img{
+  width: 24px;
+  height: 24px;
+}
+
+.icona {
+  width: 24px;
+  height: 24px;
+}
+
+body {
+  background-color: var(--win-bg);
+  font-family: var(--font-main);
+  color: var(--win-text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.finestra-desktop {
+  margin: 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.finestra {
+  background: var(--win-window-bg);
+  box-shadow: var(--shadow-out);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.barra-titolo {
+  background: linear-gradient(to right, var(--win-blue), var(--win-blue-light));
+  color: var(--win-white);
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  font-family: var(--font-title);
+  font-size: 20px;
+}
+
+.barra-menu {
+  display: flex;
+  padding: 4px;
+  border-bottom: 1px solid var(--win-dark);
+}
+
+.corpo-finestra {
+  display: flex;
+  flex: 1;
+}
+
+.barra-laterale {
+  width: var(--larghezza-navbar);
+  background: var(--win-gray);
+  padding: 8px;
+}
+
+.barra-laterale a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px;
+  text-decoration: none;
+  color: var(--win-black);
+}
+
+.barra-laterale a:hover {
+  background: var(--win-highlight);
+  color: var(--win-white);
+}
+
+.contenuto-principale {
+  flex: 1;
+  padding: 16px;
+  background: var(--win-white);
+}
+
+.sezione {
+  margin-bottom: 40px;
+}
+
+.intestazione-sezione {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(to right, var(--win-blue), var(--win-blue-light));
+  color: var(--win-white);
+  padding: 6px;
+  height: 30px;
+}
+
+.box-avviso {
+  background: var(--win-gray);
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+}
