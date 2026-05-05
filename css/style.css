@@ -122,3 +122,34 @@ body {
   display: flex;
   gap: 10px;
 }
+
+.win-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+ 
+.win-table th {
+  background: var(--win-blue);
+  color: var(--win-white);
+  padding: 5px 10px;
+  text-align: left;
+  font-family: var(--font-main);
+  font-weight: bold;
+}
+ 
+.win-table td {
+  padding: 5px 10px;
+  border-bottom: 1px solid var(--win-dark);
+  background: var(--win-white);
+  vertical-align: top;
+}
+ 
+.win-table tr:nth-child(even) td {
+  background: #f0f0f0;
+}
+ 
+.win-table tr:hover td {
+  background: #ddeeff;
+}
